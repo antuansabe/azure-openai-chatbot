@@ -170,8 +170,7 @@ Este proyecto demuestra:
 
 **Antonio Fernández**
 - Email: antuansabe@gmail.com
-- GitHub: [@antuansabe](https://github.com/antuansabe)
-- LinkedIn: [Tu LinkedIn]
+
 
 ## 📄 Licencia
 
